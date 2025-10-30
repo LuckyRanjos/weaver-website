@@ -49,6 +49,7 @@ export default function PrivacyPolicyPage() {
               <li>
                 <strong>Local Storage:</strong> We store the following only on your device:
                 <ul className="list-disc list-inside ml-5">
+                  <li>Your phone numbers and business name.</li>
                   <li>Phone numbers of callers.</li>
                   <li>Timestamps of missed calls and messages.</li>
                   <li>Your custom chatbot responses and message settings.</li>
@@ -79,7 +80,16 @@ export default function PrivacyPolicyPage() {
           </section>
 
           <section>
-            <h3 className="text-xl font-semibold mb-2 text-gray-800">4. Your Choices and Controls</h3>
+            <h3 className="text-xl font-semibold mb-2 text-gray-800">4. Data Deletion for Weaver App</h3>
+            <ul className="list-disc list-inside space-y-2">
+              <li>Weaver does not require user accounts and stores all caller and message data locally on your device.</li>
+              <li>Uninstalling the app permanently deletes all stored data.</li>
+              <li>If you have any questions, contact: [kenchege67@gmail.com]</li>
+            </ul>
+          </section>
+
+          <section>
+            <h3 className="text-xl font-semibold mb-2 text-gray-800">5. Your Choices and Controls</h3>
             <ul className="list-disc list-inside space-y-2">
               <li>You can disable or uninstall the app at any time to stop data access.</li>
               <li>You can clear data through your device settings or within the app if such a feature is available.</li>
@@ -87,14 +97,14 @@ export default function PrivacyPolicyPage() {
           </section>
 
           <section>
-            <h3 className="text-xl font-semibold mb-2 text-gray-800">5. Children’s Privacy</h3>
+            <h3 className="text-xl font-semibold mb-2 text-gray-800">6. Children’s Privacy</h3>
             <p>
               Weaver is not intended for use by children under the age of 13. We do not knowingly collect data from children.
             </p>
           </section>
 
           <section>
-            <h3 className="text-xl font-semibold mb-2 text-gray-800">6. Changes to This Policy</h3>
+            <h3 className="text-xl font-semibold mb-2 text-gray-800">7. Changes to This Policy</h3>
             <p>
               We may update this Privacy Policy to reflect improvements or regulatory requirements. The "Last Updated"
               date at the top will be revised accordingly. We encourage you to review this policy periodically.
@@ -102,7 +112,7 @@ export default function PrivacyPolicyPage() {
           </section>
 
           <section>
-            <h3 className="text-xl font-semibold mb-2 text-gray-800">7. Contact Us</h3>
+            <h3 className="text-xl font-semibold mb-2 text-gray-800">8. Contact Us</h3>
             <p>
               If you have any questions or concerns about this policy or your data, you can reach us at:{" "}
               <a href="mailto:kenchege67@gmail.com" className="text-blue-600 hover:underline">
